@@ -1,0 +1,7 @@
+# Virtual Environment
+venv/
+no_smoke_app/venv/
+
+# Python cache
+__pycache__/
+*.pyc
